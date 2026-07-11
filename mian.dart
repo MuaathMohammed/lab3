@@ -8,3 +8,9 @@ class JaibMethod implements PaymentMethod {
     print("Paying ${amount} with Jaib Method");
   }
 }
+class JawllyMethod implements PaymentMethod {
+  @override
+  void Pay(double amount) {
+    print("Paying ${amount} with  Jawlly Payment Method");
+  }
+}
